@@ -1,0 +1,759 @@
+# Publications, newest first.
+#
+# To add a paper: copy one block below, paste it at the top of the list
+# and change the text. Keep the quotation marks. See EDITING.md for help.
+#
+#   title, authors, journal, year, link   always needed
+#   details    volume, issue and pages, or "accepted"
+#   figure     file name of a picture in content/publication-figures
+#   figure_link  where the picture leads, if not to the paper
+#   note       short remark, such as "Cover article"
+#   tags       topics for the filter on the page
+
+- title: "Automated calculation of ring-opening energies of cycloalkanes: the relevance of stereochemistry"
+  authors: "Evan M. Griffin, Faihim Ahmed, Seonah Kim, and Jaeyoung Cho"
+  journal: "Proceedings of the Combustion Institute"
+  details: "42, 106839"
+  year: 2026
+  link: "https://doi.org/10.1016/j.proci.2026.106839"
+
+- title: "TopoFormer: a topological-geometric neural network for accurate protein solubility prediction"
+  authors: "Sabari N. Kumar, Olivia Harman, Sumin Song, Yeonjoon Kim, Robert S. Paton, and Seonah Kim"
+  journal: "Digital Discovery"
+  details: "5, 4512 - 4526"
+  year: 2026
+  link: "https://doi.org/10.1039/d6dd00219f"
+  figure: "2026-topoformer-a-topological-geometric-neural-networ.png"
+
+- title: "Versatile Mechanism-aware Yield Prediction Model of Ultrahigh-throughput Medicinal Chemistry Reactions"
+  authors: "Sumin Song, Xueying Zhang, Taige Lu, Tim Cernak, and Seonah Kim"
+  journal: "ChemRxiv"
+  year: 2026
+  link: "https://doi.org/10.26434/chemrxiv.15004686/v1"
+  figure: "2026-versatile-mechanism-aware-yield-prediction-model.png"
+
+- title: "Solvent structure and dynamics of ion pairs between a ruthenium photocatalyst and a countercation studied with infrared spectroscopy"
+  authors: "Sarah Hall, Luke Guerrieri, Collin Hansen, Su-min Song, Seonah Kim, Megan Lazorski, and Amber T. Krummel"
+  journal: "Physical Chemistry Chemical Physics"
+  details: "accepted"
+  year: 2026
+  link: "https://doi.org/10.1039/d6cp00314a"
+  figure: "2026-solvent-structure-and-dynamics-of-ion-pairs-betw.png"
+
+- title: "Learning Diffusion from Sparse Data: A Machine-Learning Bridge between Molecular Motion and Macroscopic Transport"
+  authors: "Hojin Jung, Su-min Song, Sabari Kumar, Collin Hansen, Maxwell Simon, Juhui Lee, Yutong Qi, Kyung-Min Lim, and Seonah Kim"
+  journal: "J. Chem. Inf. Model."
+  details: "66 (15), 8792–8804"
+  year: 2026
+  link: "https://doi.org/10.1021/acs.jcim.6c00770"
+  figure: "2026-learning-diffusion-from-sparse-data-a-machine-le.jpg"
+
+- title: "Compositional effect on the ϕ-sensitivity of ignition delay time in multi-component gasoline"
+  authors: "Faihim Ahmed, Jaeyoung Cho, Song Cheng, S. Scott Goldsborough, Seonah Kim†"
+  journal: "Combustion and Flame"
+  details: "289, 114979"
+  year: 2026
+  link: "https://doi.org/10.1016/j.combustflame.2026.114979"
+  figure: "https://ars.els-cdn.com/content/image/1-s2.0-S0010218026002154-gr1_lrg.jpg"
+
+- title: "Deep learning for asymmetric catalysis"
+  authors: "Robert S. Paton, Seonah Kim"
+  journal: "Nat. Comput. Sci."
+  details: "6, 115–116"
+  year: 2026
+  link: "https://doi.org/10.1038/s43588-026-00954-6"
+  figure: "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs43588-026-00954-6/MediaObjects/43588_2026_954_Fig1_HTML.png"
+
+- title: "A Fragment Based Approach Towards Curating, Comparing and Developing Machine Learning Models Applied in Photochemistry"
+  authors: "Raúl Pérez-Soto,† Mihai V. Popescu,† Sabari Kumar,† Leticia Adao Gomes, Changyeob Lee, Elijah Shore, Steven A. Lopez, Robert S. Paton, Seonah Kim"
+  journal: "Chem. Sci."
+  details: "16, 21874-21866"
+  year: 2025
+  link: "https://doi.org/10.1039/D5SC05615B"
+  figure: "2025-a-fragment-based-approach-towards-curating-compa.png"
+
+- title: "Enhancing Predictive Models for Solubility in Multicomponent Solvent Systems using Semi-Supervised Graph Neural Networks"
+  authors: "Hojin Jung, Christopher D. Stubbs, Sabari Kumar, Raúl Pérez-Soto, Su-min Song, Yeonjoon Kim, Seonah Kim"
+  journal: "Digital Discovery"
+  details: "4, 1492-1504"
+  year: 2025
+  link: "https://doi.org/10.1039/D5DD00015G"
+  figure: "2025-enhancing-predictive-models-for-solubility-in-mu.jpg"
+
+- title: "Substrate-Photocatalyst Reactivity Matching Enables Broad Aryl Halide Scope in Light-Driven, Reductive Cross-Electrophile Coupling Using 13C NMR as a Predictor"
+  authors: "Cameron H. Chrisman, W. Zachary Elder, Graham C. Haug, Raúl Pérez-Soto, Amreen K. Bains, Claire Jepsen, Trevor K. Stewart, Trevor C. Sherwood, Max Kudisch, David J. Boston, Chern-Hooi Lim, Eric M. Simmons, Seonah Kim, Robert S. Paton, Garret M. Miyake"
+  journal: "ACS Catal."
+  details: "15, 8103–8113"
+  year: 2025
+  link: "https://doi.org/10.1021/acscatal.5c02019"
+  figure: "2025-substrate-photocatalyst-reactivity-matching-enab.png"
+  figure_link: "https://pubs.acs.org/accacs/article/15/10/8103/3771079/Substrate-Photocatalyst-Reactivity-Matching"
+
+- title: "Properties and Autoignition reactivity of diesel boiling range ethers produced from Guerbet alcohols"
+  authors: "Robert L. McCormick, Jon Luecke, Samah Y. Mohamed, Gina M. Fioroni, Nimal Naser, Teresa L. Alleman, Seonah Kim, Michael P. Lanci, Kenneth Kar"
+  journal: "Fuel Communications"
+  details: "22, 100131"
+  year: 2025
+  link: "https://doi.org/10.1016/j.jfueco.2024.100131"
+
+- title: "Predicting homopolymer and copolymer solubility through machine learning"
+  authors: "Christopher D. Stubbs, Yeonjoon Kim, Ethan C. Quinn, Raúl Pérez-Soto, Eugene Y.-X. Chen, and Seonah Kim"
+  journal: "Digital Discovery"
+  details: "4, 424-437"
+  year: 2025
+  link: "https://doi.org/10.1039/D4DD00290C"
+  figure: "2025-predicting-homopolymer-and-copolymer-solubility.png"
+
+- title: "Chemical Kinetics Investigations of Dibutyl Ether Isomers Oxidation in a Laminar Flow Reactor"
+  authors: "Nimal Naser, Samah Y. Mohamed, Gina M. Fioroni, Seonah Kim, and Robert L. McCormick"
+  journal: "Energy & Fuels"
+  details: "38, 22, 22501–22515"
+  year: 2024
+  link: "https://doi.org/10.1021/acs.energyfuels.4c03432"
+  figure: "2024-chemical-kinetics-investigations-of-dibutyl-ethe.png"
+
+- title: "High-Pressure Rate Rules for Ether Alkylperoxy Radical Isomerization"
+  authors: "Samah Y. Mohamed, Yeonjoon Kim, Gina Fioroni, Seonah Kim, and Robert McCormick"
+  journal: "The Journal of Physical Chemistry, A"
+  details: "128 (38), 8220-8231"
+  year: 2024
+  link: "https://doi.org/10.1021/acs.jpca.4c04840"
+  figure: "2024-high-pressure-rate-rules-for-ether-alkylperoxy-r.png"
+
+- title: "The Sooting Behavior of Lactones as Sustainable Fuels"
+  authors: ". Zhanhong Xiang, Mehmet Acikel, Collin Hansen, Ga-un Jeong, Raul Perez-Soto, David Want, Vivian Whoriskey, Seonah Kim, Charles McEnally, Lisa Pfefferle"
+  journal: "Sustainable Energy Fuels"
+  details: "8, 5206"
+  year: 2024
+  link: "https://doi.org/10.1039/D4SE00883A"
+
+- title: "Design Green Chemicals by Predicting Vaporization Properties Using Explainable Graph Attention Networks"
+  authors: "Yeonjoon Kim, Jaeyoung Cho, Hojin Jung, Lydia E. Meyer, Gina M. Fioroni, Christopher D. Stubbs, Keunhong Jeong, Robert L. McCormick, Peter C. St. John, Seonah Kim†"
+  journal: "Green Chem."
+  details: "26, 10247 - 10264"
+  year: 2024
+  link: "https://doi.org/10.1039/D4GC01994F"
+  figure: "2024-design-green-chemicals-by-predicting-vaporizatio.png"
+  figure_link: "https://doi.org/10.26434/chemrxiv-2023-hs9n1"
+
+- title: "Sooting tendencies: Combustion science for designing sustainable fuels with improved properties"
+  authors: "Lisa D. Pfefferle, Seonah Kim, Sabari Kumar, Charles S. McEnally, Raul Perez-Soto, Zhanhong Xiang, Yuan Xuan"
+  journal: "Proc. Comb. Inst."
+  details: "40, 1-4, 105750"
+  year: 2024
+  link: "https://doi.org/10.1016/j.proci.2024.105750"
+
+- title: "Experimental and numerical study of the decomposition, product spectrum, and sooting properties of adamantane fuels"
+  authors: "Ga-Un Jeong, Zhanhong Xiang, Sabari Kumar, Collin Hansen, Adri van Duin, Seonah Kim, Charles S. McEnally, Lisa D. Pfefferle, Yuan Xuan"
+  journal: "Fuel"
+  details: "378, 132886"
+  year: 2024
+  link: "https://doi.org/10.1016/j.fuel.2024.132886"
+
+- title: "Fuel property evaluation of unique fatty acid methyl esters containing β-hydroxy esters from engineered microorganisms"
+  authors: "Robert L. McCormick, Gina M. Fioroni, Samah Y. Mohamed, Nimal Naser, Teresa L. Alleman, Seonah Kim, Ziyu Wang, Ying Lin, Yiguang Ju, Kenneth Kar"
+  journal: "Fuel Comm."
+  details: "19, 100120"
+  year: 2024
+  link: "https://doi.org/10.1016/j.jfueco.2024.100120"
+
+- title: "Sooting Tendency of Substituted Aromatic Oxygenates: The Role of Functional Groups and Positional Isomerism in Vanillin Isomers"
+  authors: "Hojin Jung, Jaeyoung Cho, Yeonjoon Kim, Zhanhong Xiang, Sabari Kumar, Piper Barnard, Charles S. McEnally, Lisa D. Pfefferle, Seonah Kim"
+  journal: "Proc. Comb. Inst."
+  details: "40, 1-4, 105669"
+  year: 2024
+  link: "https://www.sciencedirect.com/science/article/abs/pii/S1540748924004772"
+
+- title: "Designing solvent systems using self-evolving solubility databases and graph neural networks"
+  authors: "Yeonjoon Kim, Hojin Jung, Sabari Kumar, Robert S. Paton, Seonah Kim†"
+  journal: "Chem. Sci."
+  details: "15, 923-939"
+  year: 2024
+  link: "https://doi.org/10.1039/D3SC03468B"
+  figure: "2024-designing-solvent-systems-using-self-evolving-so.jpg"
+  tags: [catalyst design, chemical structure effect, cheminformatics, data science, DFT, machine learning, predictive models, solvent]
+
+- title: "Simple and Efficient Enantioselective α-Deuteration Method of α-Amino Acids without External Chiral Sources"
+  authors: "Soojun Park, Jae Hyun Kim, Dongjun Kim, Yeonjoon Kim, Seonah Kim, and Sanghee Kim"
+  journal: "JACS Au"
+  details: "4, 6, 2246-2251"
+  year: 2024
+  link: "https://doi.org/10.1021/jacsau.4c00185"
+
+- title: "Accelerated chemical science with AI"
+  authors: "Seoin Back, Alán Aspuru-Guzik, Michele Ceriotti, Ganna Gryn'ova, Bartosz Grzybowski, Geun Ho Gu, Jason Hein, Kedar Hippalgaonkar, Rodrigo Hormázabal, Yousung Jung, Seonah Kim, Woo Youn Kim, Seyed Mohamad Moosavi, Juhwan Noh, Changyoung Park, Joshua Schrier, Philippe Schwaller, Tejs Vegge, O.Anatole Von Lilienfeld, Aron Walsh"
+  journal: "Digital Discovery"
+  details: "3, 23–33"
+  year: 2024
+  link: "https://doi.org/10.1039/D3DD00213F"
+  figure: "2024-accelerated-chemical-science-with-ai.png"
+
+- title: "An Experimental and Chemical Kinetic Modeling Study of 4-Butoxyheptane Combustion"
+  authors: "Sean P. Cooper, Nimal Naser, Tanusree Chatterjee, Yeonjoon Kim, Goutham Kukkadapu, Gina M. Fioroni, Seonah Kim, Olivier Mathieu, William J Pitz, Robert McCormick, Eric L. Peterson"
+  journal: "Combustion and Flame"
+  details: "267, 113568"
+  year: 2024
+  link: "https://doi.org/10.1016/j.combustflame.2024.113568"
+
+- title: "Effect of the β-hydroxy group on ester reactivity: Combustion kinetics of methyl hexanoate and 3-hydroxyhexanoate"
+  authors: ". Samah Y. Mohamed, Nimal Naser, Gina Fioroni, Jon Luecke, Yeonjoon Kim, Peter C. St. John, Robert McCormick, Seonah Kim"
+  journal: "Combustion and Flame"
+  details: "258, 2, 113071"
+  year: 2023
+  link: "https://doi.org/10.1016/j.combustflame.2023.113071"
+
+- title: "A Machine Learning Model for Automated Prediction of Bio-Oil Composition from Molecular Beam Mass Spectra"
+  authors: "Mohammed Jabed, Yeonjoon Kim, Clark Yarbrough, Anne Harman-Ware, Jessica Olstad, Reinhard Seiser, Cheyenne Paeper, Anne Starace, Seonah Kim"
+  journal: "ACS Sustainable Chemistry and Engineering"
+  details: "11, 32, 11912-11923"
+  year: 2023
+  link: "https://doi.org/10.1021/acssuschemeng.3c01821"
+  figure: "2023-a-machine-learning-model-for-automated-predictio.jpg"
+
+- title: "Designing high-performance fuels through graph neural networks for predicting cetane number of multicomponent surrogate mixtures"
+  authors: ". Yeonjoon Kim, Sabari Kumar, Jaeyoung Cho, Nimal Naser, Wonjong Ko, Peter C. St. John, Robert L. McCormick, Seonah Kim"
+  journal: "SAE Technical Paper"
+  details: "No. 2023-32-0052"
+  year: 2023
+  link: "https://www.sae.org/publications/technical-papers/content/2023-32-0052/"
+
+- title: "Expansion of Bond Dissociation Prediction with Machine Learning to Medicinally and Environmentally Relevant Chemical Space"
+  authors: "Sowndarya, S. S. V.; Kim, K.; Kim, S.; St. John, P. C.; Paton, R. S."
+  journal: "Digit. Discovery"
+  details: "2, 1900-1910"
+  year: 2023
+  link: "https://doi.org/10.1039/D3DD00169E"
+  figure: "2023-expansion-of-bond-dissociation-prediction-with-m.png"
+
+- title: "Experimental and computational studies of the production of 1,3-butadiene from 2,3-butanediol using SiO<sub>2</sub>-supported H<sub>3</sub>PO<sub>4</sub> derivatives"
+  authors: "Juan V. Alegre-Requena, Glenn R. Hafenstine, Xiangchen Huo, Yanfei Guan, Jim Stunkel, Frederick G. Baddour, Kinga A. Unocic, Bruno C. Klein, Ryan E. Davis, Robert S. Paton, Derek R. Vardon<sup>†</sup> Seonah Kim<sup>†</sup>"
+  journal: "Chem. Eng. J."
+  details: "466, 143346"
+  year: 2023
+  link: "https://www.sciencedirect.com/science/article/pii/S1385894723020776"
+  figure: "2023-experimental-and-computational-studies-of-the-pr.jpg"
+
+- title: "Short and scalable synthesis of cynandione A"
+  authors: ". Seoungwoo Kang, Yeonjoon Kim, Seonah Kim, Ju Young Ko, Jae Hyun Kim"
+  journal: "Org. Biomol. Chem."
+  details: "21, 9, 1868-1871"
+  year: 2023
+  link: "https://doi.org/10.1039/D2OB02317B"
+  figure: "2023-short-and-scalable-synthesis-of-cynandione-a.png"
+
+- title: "Sooting tendencies of terpenes and hydrogenated terpenes as sustainable transportation biofuels"
+  authors: "Junqing Zhu, Juan V. Alegre-Requena, Patrick Cherry, Dominic Curtis, Benjamin G. Harvey, Mohamed A. Jabed, Seonah Kim, Charles S. McEnally, Lisa D. Pfefferle, Josanne-Dee Woodroffe"
+  journal: "Proc. Comb. Inst."
+  details: "39, 1, 877-887"
+  year: 2023
+  link: "https://doi.org/10.1016/j.proci.2022.07.152"
+  tags: [biofuel properties, chemical structure effect, high-temperature combustion, mechanistic study, soot]
+
+- title: "Enhancing φ-sensitivity of ignition delay times through dilution of fuel-air mixture"
+  authors: "Jaeyoung Cho, Jon Luecke, Mohammad J Rahimi, Yeonjoon Kim, Bradley T Zigler, Seonah Kim<sup>†</sup>"
+  journal: "Proc. Comb. Inst."
+  details: "39, 4, 4939-4947"
+  year: 2023
+  link: "https://doi.org/10.1016/j.proci.2022.09.055"
+  figure: "2023-enhancing-sensitivity-of-ignition-delay-times-th.jpg"
+  tags: [biofuel properties, fuel blendstocks, kinetic models, low-temperature combustion]
+
+- title: "Physics-informed graph neural networks for predicting cetane number with systematic data quality analysis"
+  authors: "Yeonjoon Kim, Jaeyoung Cho, Nimal Naser, Sabari Kumar, Keunhong Jeong, Robert L. McCormick, Peter C. St. John, Seonah Kim<sup>†</sup>"
+  journal: "Proc. Comb. Inst."
+  details: "39, 4, 4969-4978"
+  year: 2023
+  link: "https://doi.org/10.1016/j.proci.2022.09.059"
+  tags: [biodiesel, biofuel properties, chemical structure effect, cheminformatics, data science, low-temperature combustion, machine learning, predictive models]
+
+- title: "A comprehensive experimental and kinetic modeling study of di-isobutylene isomers: Part 2"
+  authors: "Nitin Lokachari, Goutham Kukkadapu, Brian D. Etz, Gina M. Fioroni, Seonah Kim, Mathias Steglich, Andras Bodi, Patrick Hemberger, Sergey S. Matveev, Anna Thomas, Hwasup Song, Guillaume Vanhove, Kuiwen Zhang, Guillaume Dayma, Maxence Lailliau, Zeynep Serinyel, Alexander A. Konnov, Philippe Dagaut, William J. Pitz, Henry J. Curran"
+  journal: "Combustion and Flame"
+  details: "251, 112547"
+  year: 2023
+  link: "https://doi.org/10.1016/j.combustflame.2022.112547"
+
+- title: "A comprehensive experimental and kinetic modeling study of di-isobutylene isomers: Part 1"
+  authors: "Nitin Lokachari, Goutham Kukkadapu, Hwasup Song, Guillaume Vanhove, Guillaume Dayma, Zeynep Serinyel, Kuiwen Zhang, Roland Dauphin, Brian Etz, Seonah Kim, Mathias Steglich, Andras Bodi, Gina Fioroni, Patrick Hemberger, Sergey S. Matveev, Alexander A. Konnov, Philippe Dagaut, Scott W Wagnon, William J. Pitz, Henry J. Curran"
+  journal: "Combustion and Flame"
+  details: "251, 112301"
+  year: 2023
+  link: "https://doi.org/10.1016/j.combustflame.2022.112301"
+  tags: [biofuel properties, chemical structure effect, DFT, fuel blendstocks, low-temperature combustion, mechanistic study]
+
+- title: "Toward Rational Design of Supported Vanadia Catalysts of Lignin Conversion to Phenol."
+  authors: "Yeonjoon Kim, Mohammed A. Jabed, David M. Price, Dmitri Kilin, Seonah Kim"
+  journal: "Chem. Eng. J."
+  details: "446, 136965"
+  year: 2022
+  link: "https://doi.org/10.1016/j.cej.2022.136965"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, lignin, mechanistic study, metal catalysis, vanadia]
+
+- title: "Connecting cation site location to alkane dehydrogenation activity in Ni/BEA catalysts"
+  authors: "Carrie A. Farberow; Evan C. Wegener; Anurag Kumar; Jacob Miller; Daniel P. Dupuis; Seonah Kim; Daniel A. Ruddy"
+  journal: "J. Catal."
+  details: "413, 264-273"
+  year: 2022
+  link: "https://doi.org/10.1016/j.jcat.2022.06.023"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, zeolites]
+
+- title: "Bioderived ether design for low emission and high reactivity transport fuels."
+  authors: "Jaeyoung Cho, Yeonjoon Kim, Brian D. Etz, Gina M. Fioroni, Nimal Naser, Junqing Zhu, Zhanhong Xiang, Cameron Hays, Juan V. Alegre-Requena, Peter C. St John, Bradley T. Zigler, Charles S. McEnally, Lisa D. Pfefferle, Robert L. McCormick, Seonah Kim<sup>†</sup>"
+  journal: "Sustainable Energy and Fuels"
+  details: "6, 3975-3988"
+  year: 2022
+  link: "https://doi.org/10.1039/D2SE00293K"
+  tags: [biodiesel, biofuel properties, fuel blendstocks, high-temperature combustion, low-temperature combustion, multivariate model, predictive models]
+
+- title: "Predicting catalytic pyrolysis aromatic selectivity from Pyrolysis Vapor Composition using Mass Spectra Coupled with Statistical Analysis"
+  authors: "Anne K. Strace, David D. Lee, Kristen T. Hietala, Yeonjoon Kim, Seonah Kim, Anne E. Harman-Ware and Daniel L. Carpenter"
+  journal: "ACS Sustainable Chem. Eng."
+  details: "10, 1, 234-244"
+  year: 2022
+  link: "https://pubs.acs.org/doi/abs/10.1021/acssuschemeng.1c05916"
+  tags: [biomass upgrading, catalyst design, DFT]
+
+- title: "Chemical kinetic basis of synergistic blending for research octane number"
+  authors: "Gina M. Fioroni, Mohammed J. Rahimi, Charles K. Westbrook, Scott W. Wagnon, William J. Pitz, Seonah Kim and Robert L. McCormick"
+  journal: "Fuel"
+  details: "307, 121865"
+  year: 2022
+  link: "https://www.sciencedirect.com/science/article/pii/S0016236121017440?dgcid=rss_sd_all"
+  tags: [DFT]
+
+- title: "Elucidating the chemical pathways of soot precursor formation during combustion of 1- and 2-phenylethanol"
+  authors: "Brian D. Etz, Gina M. Fioroni, Richard A. Messerly, Mohammad J. Rahimi, Peter C. St. John, David J. Robichaud, Earl D. Christensen, Brian P. Beekley, Charles S. McEnally, Lisa D. Pfefferle, Yuan Xuan, Shubham Vyas, Robert S. Paton, Robert L. McCormick, Seonah Kim<sup>†</sup>"
+  journal: "Proc. Comb. Inst."
+  details: "38, 1, 1327-1334"
+  year: 2021
+  link: "https://doi.org/10.1016/j.proci.2020.06.072"
+  tags: [biofuel properties, chemical structure effect, DFT, high-temperature combustion, mechanistic study, soot, yield sooting index]
+
+- title: "Investigation of structural effects of aromatic compounds on sooting tendency with mechanistic insight into ethylphenol isomers"
+  authors: "Yeonjoon Kim, Brian D. Etz, Peter C. St. John, Gina M. Fioroni, Richard A. Messerly, Shubham Vyas, Brain P. Beekley, Facheng Guo, Charles S. McEnally, Lisa D. Pfefferle, Robert L. McCormick, Seonah Kim<sup>†</sup>"
+  journal: "Proc. Comb. Inst."
+  details: "38, 1, 1143-1151"
+  year: 2021
+  link: "https://doi.org/10.1016/j.proci.2020.06.321"
+  tags: [biofuel properties, chemical structure effect, DFT, high-temperature combustion, mechanistic study, soot, yield sooting index]
+
+- title: "The importance of engineered and learned molecular representations in predicting organic reactivity, selectivity and chemical properties"
+  authors: "Liliana Gallegos, Guilian Luchini, Peter C. St. John, Seonah Kim, Robert S. Paton"
+  journal: "Accounts of Chemical Research"
+  details: "54, 4, 827-836"
+  year: 2021
+  link: "https://pubs.acs.org/doi/abs/10.1021/acs.accounts.0c00745"
+
+- title: "Understanding how chemical structure affects ignition-delay-time φ-sensitivity"
+  authors: "Richard A. Messerly, Jon H. Luecke, Peter C. St. John, Brian D. Etz, Yeonjoon Kim, Bradley T. Zigler, Robert L. McCormick, Seonah Kim<sup>†</sup>"
+  journal: "Combustion & Flame"
+  details: "225, 377-387"
+  year: 2021
+  link: "https://doi.org/10.1016/j.combustflame.2020.11.004"
+  tags: [biofuel properties, chemical structure effect, kinetic models, low-temperature combustion, mechanistic study]
+
+- title: "A perspective on biomass-derived biofuels: from catalyst design principles to fuel properties"
+  authors: "Yeonjoon Kim, Anna E. Thomas, David J. Robichaud, Kristiina Iisa, Peter C. St. John, Brian D. Etz, Gina M. Fioroni, Abhijit Dutta, Robert L. McCormick, Calvin Mukarakate<sup>†</sup>, Seonah Kim<sup>†</sup>"
+  journal: "J. Haz. Mat."
+  details: "400, 5, 123198"
+  year: 2020
+  link: "https://doi.org/10.1016/j.jhazmat.2020.123198"
+  tags: [biofuel properties, biomass upgrading, catalyst design, cheminformatics, data science, DFT, machine learning]
+
+- title: "In-situ hydrogenation of bio-oil/bio-oil phenolic compounds with secondary alcohols over a synthesized mesoporous Ni/CeO2 catalyst"
+  authors: "Hoda Shafaghat, Yiu Fai Tsang, Jong-Ki Jeon, Ji Man Kim, Youri Park, Yeonjoon Kim, Seonah Kim, Young-Kwon Park"
+  journal: "Chemical Engineering Journal"
+  details: "382, 122912"
+  year: 2020
+  link: "https://doi.org/10.1016/j.cej.2019.122912"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, transition metals]
+
+- title: "Integrating Experimental and Computational Studies Unravels the Ga Species Responsible for Enhancing Alkene Production during Catalytic Upgrading of Biomass Pyrolysis Vapors over Ga/ZSM-5"
+  authors: "Kristiina Iisa, Yeonjoon Kim, Kellene A. Orton, David J. Robichaud, Rui Katahira, Michael J. Watson, Mark R. Nimlos, Joshua A. Schaidle, Calvin Mukarakate<sup>†</sup>, and Seonah Kim<sup>†</sup>"
+  journal: "Green Chem."
+  details: "22, 2403-2418"
+  year: 2020
+  link: "https://doi.org/10.1039/C9GC03408K"
+  note: "cover page, 2020 Green Chemistry Hot Articles"
+  tags: [biomass upgrading, catalyst design, coke, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "Isotopic Studies for Tracking Biogenic Carbon during Co-processing of Biomass and Vacuum Gas Oil"
+  authors: "Calvin Mukarakate, Kellene Orton, Yeonjoon Kim, Stefano Dell’Orco, Carrie A Farberow, Seonah Kim, Michael J Watson, Robert Baldwin and Kim Magrini"
+  journal: "ACS Sustainable Chem. Eng."
+  details: "8, 7, 2652-2664"
+  year: 2020
+  link: "https://doi.org/10.1021/acssuschemeng.9b05762"
+  tags: [biomass upgrading, catalyst design, coke, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "Prediction of gas-phase homolytic bond dissociation energies at near chemical accuracy with sub-second computational cost"
+  authors: "Peter C. St. John<sup>†</sup>, Yanfei Guan, Yeonjoon Kim, Seonah Kim<sup>†</sup>, Robert S. Paton<sup>†</sup>"
+  journal: "Nature Comm."
+  details: "11, 2328"
+  year: 2020
+  link: "https://www.nature.com/articles/s41467-020-16201-z"
+  tags: [bond dissociation energy, cheminformatics, data science, DFT, machine learning, predictive models, yield sooting index]
+
+- title: "Prediction of Hydroxymethylfurfural Yield in Glucose Conversion through Investigation of Lewis Acid and Organic Solvent Effects"
+  authors: "Yeonjoon Kim, Ashutosh Mittal, David J. Robichaud, Heidi M. Pilath, Brian D. Etz, Peter C. St. John, David K. Johnson<sup>†</sup>, and Seonah Kim<sup>†</sup>"
+  journal: "ACS Catalysis"
+  details: "10, 24, 14707-14721"
+  year: 2020
+  link: "https://doi.org/10.1021/acscatal.0c04245"
+  tags: [biomass upgrading, catalyst design, DFT, homogeneous catalysts, Lewis acid, mechanistic study, multivariate model, solvent, transition metals]
+
+- title: "Quantum chemical calculations for over 200,000 organic radical species and 40,000 associated closed-shell molecules"
+  authors: "Peter St. John<sup>†</sup>, Yanfei Guan, Yeonjoon Kim, Brian D. Etz, Seonah Kim<sup>†</sup>, Robert S. Paton<sup>†</sup>"
+  journal: "Scientific Data"
+  details: "7, 244"
+  year: 2020
+  link: "https://www.nature.com/articles/s41597-020-00588-x"
+  tags: [bond dissociation energy, cheminformatics, data science, DFT]
+
+- title: "Reactive Molecular Dynamics Simulations and Quantum Chemistry Calculations To Investigate Soot-Relevant Reaction Pathways for Hexylamine Isomers"
+  authors: "Hyunguk Kwon, Brian D. Etz, Matthew J. Montgomery, Richard Messerly, Sharmin Shabnam, Shubham Vyas, Adri C. T. van Duin, Charles S. McEnally, Lisa D. Pfefferle, Seonah Kim<sup>†</sup>, and Yuan Xuan<sup>†</sup>"
+  journal: "J. Phys. Chem. A"
+  details: "124, 4290-4304"
+  year: 2020
+  link: "https://doi.org/10.1021/acs.jpca.0c03355"
+  tags: [biofuel properties, chemical structure effect, DFT, high-temperature combustion, mechanistic study, molecular dynamics, soot, yield sooting index]
+
+- title: "Towards quantitative prediction of ignition-delay-time sensitivity on fuel-to-air equivalence-ratio"
+  authors: "Richard A. Messerly, Mohammad J. Rahimi, Peter C. St. John, Jon H. Luecke, Ji-Woong Park, Nabila A. Huq, Thomas D. Foust, Tianfeng Lu, Bradley T. Zigler, Robert L. McCormick, Seonah Kim<sup>†</sup>"
+  journal: "Combustion and Flame"
+  details: "214, 103-115"
+  year: 2020
+  link: "https://doi.org/10.1016/j.combustflame.2019.12.019"
+  tags: [biofuel properties, fuel blendstocks, kinetic models, low-temperature combustion, machine learning, predictive models]
+
+- title: "Development of a data-derived sooting index including oxygen-containing fuel components"
+  authors: "Peter St. John, Seonah Kim, Robert L. McCormick"
+  journal: "Energy & Fuels"
+  details: "33, 10, 10290-10296"
+  year: 2019
+  link: "https://doi.org/10.1021/acs.energyfuels.9b02458"
+  tags: [biofuel properties, data science, multivariate model, soot, yield sooting index]
+
+- title: "Experimental and theoretical insight into the soot tendencies of the methylcyclohexene isomers"
+  authors: "Seonah Kim<sup>†</sup>, Gina M. Fioroni, Ji-Woong Park, David J. Robichaud, Dhrubajyoti D. Das, Peter C. St. John, Tianfeng Lu, Charles S. McEnally, Lisa D. Pfefferle, Robert S. Paton, Thomas D. Foust, Robert L. McCormick<sup>†</sup>"
+  journal: "Proc. Comb. Inst."
+  details: "37, 1, 1083-1090"
+  year: 2019
+  link: "https://doi.org/10.1016/j.proci.2018.06.095"
+  tags: [chemical structure effect, DFT, high-temperature combustion, mechanistic study, soot, yield sooting index]
+
+- title: "Performance-Advantaged Ether Diesel Bioblendstock Production by a priori Design"
+  authors: "Nabila A. Huq, Xiangchen Huo, Glenn R. Hafenstine, Stephen M. Tifft, Jim Stunkel, Earl D. Christensen, Gina M. Fioroni, Lisa Fouts, Robert L. McCormick, Matthew R. Wiatrowski, Mary J. Biddy, Teresa L. Alleman, Raynella M. Connatser, Michael D. Kass, Patrick A. Cherry, Charles S. McEnally, Lisa D. Pfefferle, Peter St. John, Seonah Kim, Derek R. Vardon"
+  journal: "PNAS"
+  details: "116, 52, 26421-26430"
+  year: 2019
+  link: "https://doi.org/10.1073/pnas.1911107116"
+  tags: [biodiesel, biofuel properties, biomass upgrading, fuel blendstocks, predictive models]
+
+- title: "Small ester combustion chemistry: Computational kinetics and experimental study of methyl acetate and ethyl acetate"
+  authors: "Ahfaz Ahmed, William J.Pitz, Carlo Cavallotti, Marco Mehl, Nitin Lokachari, Elna J.K. Nilsson, Jui-Yang Wang, Alexander A. Konnov, Scott W. Wagnon, Bingjie Chen, Zhandong Wang, Seonah Kim, Henry J. Curran, Stephen J. Klippenstein, William L. Roberts, S. Mani Sarathy"
+  journal: "Proc. Comb. Inst."
+  details: "37, 1, 419-428"
+  year: 2019
+  link: "https://doi.org/10.1016/j.proci.2018.06.178"
+  tags: [biofuel properties, chemical structure effect, DFT, high-temperature combustion, kinetic models, low-temperature combustion]
+
+- title: "Sooting tendencies of co-optima test gasolines and their surrogates"
+  authors: "Charles S. McEnally, Yuan Xuan, Peter C. St. John, Dhrubajyoti D. Das, Abhishek Jain, Seonah Kim, Thomas A. Kwan, Lance K. Tan, Junqing Zhu, Lisa D. Pfefferle"
+  journal: "Proc. Comb. Inst."
+  details: "37, 1, 961-968"
+  year: 2019
+  link: "https://doi.org/10.1016/j.proci.2018.05.071"
+  tags: [biofuel properties, fuel blendstocks, high-temperature combustion, kinetic models, soot, yield sooting index]
+
+- title: "Tailoring Diesel Bioblendstock from Integrated Catalytic Upgrading of Carboxylic Acids: A “Fuel Property First” Approach"
+  authors: "Xiangchen Huo, Nabila A. Huq, Jim Stunkel, Nicholas S. Cleveland, Anne K. Starace, Amy E. Settle, Allyson M. York, Robert S. Nelson, David G. Brandner, Lisa Fouts, Peter C. St. John, Earl D. Christensen, Jon Luecke, J. Hunter Mack, Charles S. McEnally, Patrick A. Cherry, Lisa D. Pfefferle, Timothy J. Strathmann, Davinia Salvachúa, Seonah Kim, Robert L. McCormick, Gregg T. Beckham, Derek R. Vardon"
+  journal: "Green Chem."
+  details: "21, 5813-5827"
+  year: 2019
+  link: "https://doi.org/10.1039/C9GC01820D"
+  tags: [biodiesel, biofuel properties, biomass upgrading, fuel blendstocks, predictive models]
+
+- title: "Theoretical Determination of Size Effects in Zeolite-catalyzed Alcohol Dehydration"
+  authors: "Larissa Y. Kunz, Lintao Bu, Brandon C. Knott, Cong Liu, Mark R. Nimlos, Rajeev S. Assary, Larry A. Curtiss, David J. Robichaud, and Seonah Kim<sup>†</sup>"
+  journal: "Catalysts"
+  details: "9, 700"
+  year: 2019
+  link: "https://doi.org/10.3390/catal9090700"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "Advancing Catalytic Fast Pyrolysis through Integrated Multiscale Modeling and Experimentation: Challenges, Progress and Perspectives"
+  authors: "Peter N. Ciesielski, M. Brennan Pecha, Vivek S. Bharadwaj, Calvin Mukarakate, G. Jeremy Leong, Branden Kappes, Michael F. Crowley, Seonah Kim, Thomas D. Foust, Mark R. Nimlos"
+  journal: "Wiley Interdisciplinary Reviews: Energy and Environment"
+  details: "DOI: 10.1002/wene.297"
+  year: 2018
+  link: "https://doi.org/10.1002/wene.297"
+  tags: [biomass upgrading, catalyst design, DFT, mesoporous, microporous, molecular dynamics, QM/MM]
+
+- title: "Consideration of the Aluminum Distribution in Zeolites in Theoretical and Experimental Catalysis Research"
+  authors: "Brandon C. Knott, Claire T. Nimlos, David J. Robichaud, Mark R. Nimlos, Seonah Kim<sup>†</sup>, Rajamani Gounder<sup>†</sup>"
+  journal: "ACS Catal."
+  details: "8, 770-784"
+  year: 2018
+  link: "https://doi.org/10.1021/acscatal.7b03676"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "Different Behaviors of a Substrate in P450 Decarboxylase and Hydroxylase Reveal Reactivity-Enabling Actors"
+  authors: "Vivek S. Bharadwaj, Seonah Kim, Michael T. Guarnieri, Michael F. Crowley"
+  journal: "Scientific Reports"
+  details: "8, 12826"
+  year: 2018
+  link: "https://www.nature.com/articles/s41598-018-31237-4"
+  tags: [biomass upgrading, catalyst design, DFT, enzymatic catalysts, molecular dynamics, QM/MM]
+
+- title: "Diffusion of aromatic hydrocarbons in hierarchical mesoporous H-ZSM-5"
+  authors: "Lintao Bu, Mark R. Nimlos, David J. Robichaud, Seonah Kim†"
+  journal: "Catalysis Today"
+  details: "312, 73-81"
+  year: 2018
+  link: "https://doi.org/10.1016/j.cattod.2018.02.012"
+  tags: [catalyst design, coke, diffusion, heterogeneous catalysts, mesoporous, microporous, molecular dynamics, zeolites]
+
+- title: "Experimental and theoretical study of oxidative stability of alkylated furans used as gasoline blend components"
+  authors: "Earl Christensen<sup>†</sup>, Gina M. Fioroni, Seonah Kim<sup>†</sup>, Lisa Fouts, Erica Gjersing, Robert S. Paton, and Robert L. McCormick"
+  journal: "Fuel"
+  details: "576-585"
+  year: 2018
+  link: "https://doi.org/10.1016/j.fuel.2017.10.066"
+  tags: [biofuel properties, chemical structure effect, DFT, fuel blendstocks, mechanistic study]
+
+- title: "Improving Biomass Pyrolysis Economics by Integrating Vapor and Liquid Phase Upgrading"
+  authors: "Kristiina Iisa, Michael J. Watson, Jeroen ten Dam, Abhijit Dutta, Robert M. Baldwin, Calvin Mukarakate, Seonah Kim, David J. Robichaud and Mark R. Nimlos"
+  journal: "Green Chem."
+  details: "20, 567"
+  year: 2018
+  link: "https://doi.org/10.1039/C7GC02947K"
+  tags: [biomass upgrading, catalyst design, heterogeneous catalysts, transition metals, zeolites]
+
+- title: "Measuring and Predicting Sooting Tendencies of Oxygenates, Alkanes, Alkenes, Cycloalkanes, and Aromatics on a Unified Scale"
+  authors: "Dhruhajyoti D. Das, Peter St. John, Charles S. McEnally, Seonah Kim, Lisa D. Pfefferle"
+  journal: "Combustion and Flame"
+  details: "190, 349-364"
+  year: 2018
+  link: "https://doi.org/10.1016/j.combustflame.2017.12.005"
+  tags: [biofuel properties, chemical structure effect, data science, machine learning, predictive models, soot, yield sooting index]
+
+- title: "Sooting tendencies of aromatic hydrocarbons with oxygen- containing side-chains"
+  authors: "Brian P. Beekley, Charles S. McEnally, Peter C. St. John, Seonah Kim, Abhishek Jain, Hyunguk Kwon, Yuan Xuan, Lisa D. Pfefferle"
+  journal: "ESSCI (Eastern States Section of the Combustion Institute) Spring 2018"
+  details: "Proceedings of the Combustion Institute"
+  year: 2018
+  link: "https://pennstate.pure.elsevier.com/en/publications/sooting-tendencies-of-aromatic-hydrocarbons-with-oxygencontaining"
+  tags: [biofuel properties, bond dissociation energy, chemical structure effect, DFT, soot, yield sooting index]
+
+- title: "Structural and molecular dynamics studies of a C1-oxidizing lytic polysaccharide monooxygenase from Heterobasidion irregulare reveal amino acids important for substrate recognition"
+  authors: "Bing Liu, Abhishek A. Kognole, Miao Wu, Bjørge Westereng, Michael F. Crowley, Seonah Kim, Maria Dimarogona, Christina M. Payne, Mats Sandgren"
+  journal: "The FEBS Journal"
+  details: "285, 2225-2242"
+  year: 2018
+  link: "https://doi.org/10.1111/febs.14472"
+  tags: [biomass upgrading, catalyst design, enzymatic catalysts, molecular dynamics]
+
+- title: "A quantitative model for the prediction of sooting tendency from molecular structure"
+  authors: "Peter C. St John, Paul Kairys, Dhrubajyoti D. Das, Charles S. McEnally, Lisa D. Pfefferle, David J. Robichaud, Mark R. Nimlos, Bradley T. Zigler, Robert L. McCormick, Thomas D. Foust, Yannick J. Bomble, and Seonah Kim†"
+  journal: "Energy & Fuels"
+  details: "31 (9), 9983-9990"
+  year: 2017
+  link: "https://doi.org/10.1021/acs.energyfuels.7b00616"
+  tags: [biofuel properties, chemical structure effect, data science, machine learning, predictive models, soot, yield sooting index]
+
+- title: "Diffusion of biomass pyrolysis products in H-ZSM-5 by molecular dynamics simulations"
+  authors: "Lintao Bu, Mark R. Nimlos, David J. Robichaud, and Seonah Kim†"
+  journal: "J. Phys. Chem. C"
+  details: "121, 500-510"
+  year: 2017
+  link: "https://doi.org/10.1021/acs.jpcc.6b10871"
+  note: "Selected Special Issue as part of The Journal of Physical Chemistry virtual special issue “Mark S. Gordon Festschrift”"
+  tags: [catalyst design, diffusion, heterogeneous catalysts, microporous, molecular dynamics, zeolites]
+
+- title: "Exploring low-temperature dehydrogenation at ionic Cu sites in beta zeolite to enable alkane recycle in dimethyl ether homologation"
+  authors: "Carrie A. Farberow, Singfoong Cheah, Seonah Kim, Jeffrey T. Miller, James R. Gallagher, Jesse Hensley, Joshua A. Schaidle and Daniel A. Ruddy"
+  journal: "ACS Catal."
+  details: "7, 5, 3662-3667"
+  year: 2017
+  link: "https://doi.org/10.1021/acscatal.6b03582"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, QM/MM, transition metals, zeolites]
+
+- title: "Through-Space Ultrafast Photoinduced Electron Transfer Dynamics of a C70-Encapsulated Bisporphyrin Covalent Organic Polyhedron in a Low-Dielectric Medium"
+  authors: "Michael Ortiz, Sung Cho, Jens Niklas, Seonah Kim, Oleg G. Poluektov, Wei Zhang, Garry Rumbles, Jaehong Park"
+  journal: "JACS"
+  details: "139, 4286-4289"
+  year: 2017
+  link: "https://doi.org/10.1021/jacs.7b00220"
+
+- title: "Understanding Trends in Autoignition of Biofuels: Homologous Series of Oxygenated C5 Molecules"
+  authors: "Lintao Bu, Peter N. Ciesielski, David J. Robichaud, Seonah Kim, Robert L. McCormick, Thomas D. Foust, and Mark R. Nimlos"
+  journal: "J. Phys. Chem. A"
+  details: "127, 121, 5475-5486"
+  year: 2017
+  link: "https://doi.org/10.1021/acs.jpca.7b04000"
+  tags: [biofuel properties, chemical structure effect, DFT, low-temperature combustion, mechanistic study]
+
+- title: "Furan production from glycolaldehyde over HZSM-5"
+  authors: "Seonah Kim<sup>†</sup>, Tabitha J. Evans, Calvin Mukarakate, Lintao Bu, Gregg T. Beckham, Mark R. Nimlos, Robert S. Paton and David J. Robichaud<sup>†</sup>"
+  journal: "ACS Sustainable Chem. Eng."
+  details: "4, 5, 2615-2623"
+  year: 2016
+  link: "https://doi.org/10.1021/acssuschemeng.6b00101"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "Carbocation Stability in H-ZSM-5 at High Temperature"
+  authors: "Glen A. Ferguson, Lei Cheng, Lintao Bu, Seonah Kim, David J. Robichaud, Mark R. Nimlos, Larry A. Curtiss, Gregg T. Beckham"
+  journal: "J. Phys. Chem. A."
+  details: "119, 11397-11405"
+  year: 2015
+  link: "https://doi.org/10.1021/acs.jpca.5b07025"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "Ethanol Dehydration in HZSM-5 studied by Density Functional Theory: Evidence for Concerted Process"
+  authors: "Seonah Kim†, David J. Robichaud, Gregg T. Beckham, Robert S. Paton, and Mark R. Nimlos†"
+  journal: "J. Phys. Chem. A."
+  details: "119, 15, 3604-3614"
+  year: 2015
+  link: "https://doi.org/10.1021/jp513024z"
+  tags: [biomass upgrading, catalyst design, DFT, heterogeneous catalysts, mechanistic study, QM/MM, zeolites]
+
+- title: "A Mechanistic Investigation of Acid-Catalyzed Cleavage of Aryl-Ether Linkages: Implications for Lignin Depolymerization in Acidic Environments"
+  authors: "Matthew R. Sturgeon*, Seonah Kim*, Kelsey Lawrence, Robert S. Paton, Stephen C. Chmely, Mark Nimlos, Thomas D. Foust, Gregg T. Beckham"
+  journal: "ACS Sustainable Chem. Eng."
+  details: "2, 472-485"
+  year: 2014
+  link: "https://doi.org/10.1021/sc400384w"
+  tags: [biomass upgrading, DFT, mechanistic study]
+
+- title: "Crystal structure of glycoside hydrolase family 127 β-l-arabinofuranosidase from Bifidobacterium longum"
+  authors: "Tasuku Ito*, Kyo Saikawa*, Seonah Kim*, Kiyotaka Fujita, Akihiro Ishiwata, Sophon Kaeothip, Takatoshi Arakawa, Takyoshi Wakagi, Gregg T. Beckhame, Yukishige Ito, Shinya Fushinobu"
+  journal: "Biochem. Biophys. Res. Commun."
+  details: "447, 32-37"
+  year: 2014
+  link: "https://doi.org/10.1016/j.bbrc.2014.03.096"
+  tags: [catalyst design, DFT, enzymatic catalysts, mechanistic study, transition metals]
+
+- title: "Quantum Mechanical Calculations suggest that Lytic Polysaccharide Monooxygenases employ a Copper-oxyl, Oxygen-rebound Mechanism"
+  authors: "Seonah Kim, Mats Sandgren, Jerry Ståhlberg, Robert S. Paton, Gregg T. Beckham"
+  journal: "PNAS"
+  details: "111, 149-154"
+  year: 2014
+  link: "https://doi.org/10.1073/pnas.1316609111"
+  tags: [biomass upgrading, catalyst design, DFT, enzymatic catalysts, mechanistic study, transition metals]
+
+- title: "Structural and electronic snapshots during the transition from a Cu(II) to Cu(I) metal center of a lytic polysaccharide monooxygenase by X-ray photo-reduction"
+  authors: "Mikael Gudmundsson*, Seonah Kim*, Miao Wu*, Takuya Ishida, Majid Hadadd Momeni, Gustav Vaaje-Kolstad, Daniel Lundberg, Antoine Royant, Jerry Ståhlberg, Vincent G.H. Eijsink, Gregg T. Beckham, and Mats Sandgren"
+  journal: "JBC"
+  details: "289, 18782-18792"
+  year: 2014
+  link: "https://doi.org/10.1074/jbc.M114.563494"
+  tags: [biomass upgrading, catalyst design, DFT, enzymatic catalysts, transition metals]
+
+- title: "Aromatic Claisen Rearrangements of O-Phrenylated Tyrosine and Model Prenyl Aryl Ethers: Computational Study of the Role of Water on Acceleration of Claisen Rearrangements"
+  authors: "Silvia Osuna, Seonah Kim, Guillaume Bollot, K. N. Houk"
+  journal: "Eur. J. Org. Chem."
+  details: "2823-2831"
+  year: 2013
+  link: "https://doi.org/10.1002/ejoc.201201738"
+
+- title: "Crystal structure and computational characterization of the lytic polysaccharide monooxygenase GH61D from the basidiomycota fungus Phanerochaete chrysosporium"
+  authors: "Miao Wu, Gregg T. Beckham, Anna M. Larsson, Takuya Ishida, Seonah Kim, Christina M. Payne, Michael E. Himmel, Michael F. Crowley, Svein J. Horn, Bjorge Westereng, Kiyohiko Igarashi, Masahiro Samejima, Jerry Stahlberg, Vincent G. H. Eijsink, Mats Sandgren"
+  journal: "J. Biol. Chem."
+  details: "288, 12828-12839"
+  year: 2013
+  link: "https://doi.org/10.1074/jbc.M113.459396"
+  tags: [biomass upgrading, enzymatic catalysts, molecular dynamics]
+
+- title: "Diels-Alder Reactivities of Strained and Unstrained Cycloalkenes with Normal and Inverse-Electron-Demand Dienes: Activation Barriers and Distortion/Interaction Analysis"
+  authors: "Fang Liu, Robert S. Paton, Seonah Kim, Yong Liang, K. N. Houk"
+  journal: "JACS"
+  details: "135, 41, 156442-15649"
+  year: 2013
+  link: "https://doi.org/10.1021/ja408437u"
+
+- title: "Mechanistic study of a Ru-xantphos catalyst for tandem alcohol dehydrogenation and reductive aryl-ether cleavage"
+  authors: "Stephen C. Chmely*, Seonah Kim*, Peter N. Ciesielski, Gonzalo Jimenez-Oses, Robert S. Paton, Gregg T. Beckham"
+  journal: "ACS Catal."
+  details: "3, 963-974"
+  year: 2013
+  link: "https://doi.org/10.1021/cs400110r"
+  tags: [biomass upgrading, DFT, homogeneous catalysts, mechanistic study, transition metals]
+
+- title: "A Synthetic Recursive “+1” Pathway for Carbon Chain Elongation"
+  authors: "Ryan J. Marcheschi, Han Li, Kechun Zhang, E.lizabeth L. Noey, Seonah Kim, Asha Chaubey, K. N. Houk, and James C. Liao"
+  journal: "ACS Chem. Biol."
+  details: "7, 689-697"
+  year: 2012
+  link: "https://doi.org/10.1021/cb200313e"
+
+- title: "Computational Design of New Protein Catalysts"
+  authors: "Gert Kiss, Scott A. Johnson, Geoffrey Nosrati, Nihan Celebi-Olcum, Seonah Kim, Robert S. Paton, K. N. Houk"
+  journal: "Book Chapter for Modeling of Molecular Properties"
+  details: "Chapter 16, Wiley-VCH Verlag GmbH & Co."
+  year: 2011
+  link: "https://onlinelibrary.wiley.com/doi/10.1002/9783527636402.ch16"
+  tags: [enzymatic catalysts, molecular dynamics]
+
+- title: "Computational Study of Bond Dissociation Enthalpies for a Large Range of Native and Modified Lignins"
+  authors: "Seonah Kim, Stephen C. Chmely Mark R. Nimlos, Yannick J. Bomble, Thomas D. Foust, R. S. Paton, and Gregg T. Beckham"
+  journal: "J. Phys. Chem. Lett."
+  details: "2, 2846-2852"
+  year: 2011
+  link: "https://doi.org/10.1021/jz201182w"
+  tags: [biomass upgrading, bond dissociation energy, DFT]
+
+- title: "Experimental Diels-Alder Reactivities of Cycloalkenones and Cyclic Dienes Explained through Transition-State Distortion Energies"
+  authors: "R. S. Paton, Seonah Kim, Audrey G. Ross, Samuel J. Danishefsky, and K. N. Houk"
+  journal: "Angew. Chem. Int. Ed."
+  details: "50, 10366-10368"
+  year: 2011
+  link: "https://onlinelibrary.wiley.com/doi/abs/10.1002/anie.201103998"
+
+- title: "Facilitation Scientific Discovery using Scientific Workflows on the Grid"
+  authors: "Jianwu Wang, Prakashan Korambath, Seonah Kim, Scott A. Johnson, Kejian Jin, Daniel Crawl, Ilkay Atintas, Shava Smallen, Bill Labate, and K. N. Houk"
+  journal: "Book Chapter for Guide to e-Science: Computer Communications and Networks"
+  details: "Part 4, 353-382"
+  year: 2011
+  link: "https://link.springer.com/chapter/10.1007/978-0-85729-439-5_13"
+
+- title: "Theoretical Enzyme Design using the Kepler Scientific Workflows on the Grid"
+  authors: "Jianwu Wang, Prakashan Korambath, Seonah Kim, Scott A. Johnson, Kejian Jin, Daniel Crawl, Ilkay Atintas, Shava Smallen, Bill Labate, and K. N. Houk"
+  journal: "Procedia Computer Science"
+  details: "1, 1, 1175-1184, ICCS 2010"
+  year: 2010
+  link: "https://doi.org/10.1016/j.procs.2010.04.131"
+
+- title: "Bad Seeds Sprout Perilous Dynamics: Stochastic Thermostat Induced Synchronization of Molecular Dynamics Trajectories in Biomolecules"
+  authors: "Daniel J. Sindhikara, Seonah Kim, Art Voter, and Adrian E. Roitberg"
+  journal: "J. Chem. Theory Chem."
+  details: "5(6), 1624-1631"
+  year: 2009
+  link: "https://pubs.acs.org/doi/abs/10.1021/ct800573m"
+
+- title: "Crystal Structure Prediction (CSP) of Flexible Molecules using Parallel Genetic Algorithms with a Standard Force Field"
+  authors: "Seonah Kim, Anita M. Orendt, Marta B. Ferraro, and Julio C. Facelli"
+  journal: "J. Comput. Chem."
+  details: "30, 1973-1985"
+  year: 2009
+  link: "https://onlinelibrary.wiley.com/doi/abs/10.1002/jcc.21189"
+
+- title: "Theoretical Studies of Short Polyproline Systems: Recalibration of a Molecular Ruler"
+  authors: "Elena Dolghih, Wilfredo Ortiz, Seonah Kim, Brent P. Krueger, Jeffrey L. Krause, and Adrian E. Roitberg"
+  journal: "J. Phys. Chem. A"
+  details: "113, 4639-4646"
+  year: 2009
+  link: "https://pubs.acs.org/doi/10.1021/jp811395r"
+
+- title: "Crystal Structure Prediction of Flexible Molecules with Genetic Algorithms and Standard Force Field"
+  authors: "Julio C. Facelli, Seonah Kim, Anita M. Orendt, Marta B. Ferraro, Ian Pimienta and Victor Bazterra"
+  journal: "Aca Cryst."
+  details: "A64, C226"
+  year: 2008
+  link: "https://doi.org/10.1107/S010876730809274X"
+
+- title: "Simulation Temperature Jumps for Protein Folding"
+  authors: "Seonah Kim and Adrian Roitberg"
+  journal: "J. Phys. Chem. B"
+  details: "112, 1525-1532"
+  year: 2008
+  link: "https://pubs.acs.org/doi/abs/10.1021/jp0727392"

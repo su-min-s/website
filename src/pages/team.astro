@@ -1,0 +1,46 @@
+---
+import { Image } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { people } from '../lib/data';
+import { picture } from '../lib/images';
+
+const { current, alumni } = await people();
+const members = await Promise.all(current.map(async (p) => ({ ...p.data, Bio: (await render(p)).Content })));
+---
+<Base title="Team">
+  <h1>Team</h1>
+  <ul class="jump"><li><a href="#current">Current Team Members</a></li><li><a href="#alumni">Alumni Team Members</a></li></ul>
+  <section id="current">
+    <h2 class="visually-hidden">Current Team Members</h2>
+    {members.map(({ Bio, ...p }) => (
+      <article class="entry person">
+        {p.photo ? <Image src={picture('team/photos', p.photo)} alt={p.name} width={180} height={180} densities={[1, 2]} fit="cover" /> : <span class="no-photo" />}
+        <div>
+          <h3>{p.name} ({p.years})</h3>
+          <p class="facts">
+            {p.role && <strong>{p.role}</strong>}
+            {p.degree && <span>{p.degree}</span>}
+            {p.note && <span>{p.note}</span>}
+            <span>
+              {p.email && <a href={`mailto:${p.email}`}>{p.email}</a>}
+              {p.linkedin && <a href={p.linkedin} aria-label={`${p.name} on LinkedIn`}>LinkedIn</a>}
+            </span>
+          </p>
+          <Bio />
+        </div>
+      </article>
+    ))}
+  </section>
+  <section id="alumni">
+    <h2>Alumni Team Members</h2>
+    <table>
+      <thead><tr><th scope="col">Name</th><th scope="col">Years in the Lab</th><th scope="col">First Appointment</th></tr></thead>
+      <tbody>
+        {alumni.map(({ data: p }) => (
+          <tr><th scope="row">{p.name}</th><td>{p.years}{p.note && <><br />{p.note}</>}</td><td>{p.now}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+</Base>

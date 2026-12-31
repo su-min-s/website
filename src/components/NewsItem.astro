@@ -1,0 +1,16 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import { longDate, newsAddress } from '../lib/data';
+import { picture } from '../lib/images';
+
+interface Props { post: CollectionEntry<'news'> }
+const { post } = Astro.props;
+---
+<li class="news-item">
+  {post.data.cover ? <Image src={picture('news/photos', post.data.cover)} alt="" width={64} height={64} densities={[1, 2]} fit="cover" /> : <span class="no-photo" />}
+  <div>
+    <time datetime={post.data.date.toISOString().slice(0, 10)}>{longDate(post.data.date)}</time>
+    <a href={newsAddress(post)}>{post.data.title}</a>
+  </div>
+</li>

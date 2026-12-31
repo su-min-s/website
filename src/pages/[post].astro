@@ -1,0 +1,27 @@
+---
+import { Image } from 'astro:assets';
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Gallery from '../components/Gallery.astro';
+import { longDate, newsAddress, newsPosts } from '../lib/data';
+import { picture } from '../lib/images';
+
+export const getStaticPaths = async () =>
+  (await newsPosts()).map((post) => ({ params: { post: newsAddress(post).slice(1, -1) }, props: { post } }));
+const { post } = Astro.props;
+const { title, date, cover, photos } = post.data;
+const { Content } = await render(post);
+const image = cover ? picture('news/photos', cover) : undefined;
+// The cover goes on top unless the post already shows it further down.
+const onTop = image && !photos.includes(cover!) && !post.body?.includes(`photos/${cover}`);
+---
+<Base title={title} image={image}>
+  <article class="text post">
+    <h1>{title}</h1>
+    <p class="date"><time datetime={date.toISOString().slice(0, 10)}>{longDate(date)}</time></p>
+    {onTop && <Image class="cover" src={image!} alt="" widths={[500, 1000]} sizes="(max-width: 700px) 90vw, 700px" />}
+    <Content />
+    {photos.length > 0 && <Gallery folder="news/photos" photos={photos} title={title} />}
+    <p class="back"><a href="/lab-news/">All lab news</a></p>
+  </article>
+</Base>

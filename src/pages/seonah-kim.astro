@@ -1,0 +1,15 @@
+---
+import { Image } from 'astro:assets';
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { picture } from '../lib/images';
+
+const page = (await getEntry('pages', 'seonah-kim'))!;
+const { Content } = await render(page);
+---
+<Base title="Seonah Kim">
+  <div class="profile">
+    <Image src={picture('pages/images', page.data.photo!)} alt="Seonah Kim" width={270} densities={[1, 2]} />
+    <div class="text"><h1>{page.data.title}</h1><Content /></div>
+  </div>
+</Base>

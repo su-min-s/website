@@ -1,0 +1,111 @@
+---
+import '@fontsource-variable/open-sans';
+import '../styles/site.css';
+import { Image, getImage } from 'astro:assets';
+import banner from '../images/banner.png';
+import logo from '../images/colorado-state-logo.png';
+import labLogo from '../images/bioenergy-lab-logo.jpg';
+import { researchTopics } from '../lib/data';
+
+interface Props { title?: string; description?: string; image?: ImageMetadata }
+const {
+  title,
+  description = 'The Kim Research Group at Colorado State University uses computational modeling to turn biomass into renewable chemicals, polymers and fuels.',
+  image,
+} = Astro.props;
+
+const short: Record<string, string> = {
+  'design-principles': 'De Novo Catalyst Design',
+  'materials-design-for-catalytic-upgrading-of-biomass': 'Materials Design',
+  'bottom-up-predictions-design-of-biofuel-and-engine-performance': 'Data-Driven Predictions',
+};
+const menu: { label: string; href: string; children?: { label: string; href: string }[] }[] = [
+  { label: 'Home', href: '/' },
+  {
+    label: 'Research', href: '/research/',
+    children: (await researchTopics()).map((t) => ({ label: short[t.id] ?? t.data.title, href: `/research/${t.id}/` })),
+  },
+  { label: 'Seonah Kim', href: '/seonah-kim/' },
+  { label: 'Team', href: '/team/' },
+  { label: 'Publications', href: '/publications/' },
+  { label: 'Resources', href: '/resources/' },
+  { label: 'Lab News', href: '/lab-news/' },
+  { label: 'Join', href: '/join/' },
+];
+const profiles = [
+  { label: 'X', href: 'https://twitter.com/sun9823' },
+  { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=3EbMdooAAAAJ&hl=en' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/seonah-kim-6412896/' },
+];
+// The address without the subfolder a test copy may live in.
+const here = `/${Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length).replace(/^\//, '')}`;
+const isTestCopy = Astro.site?.hostname !== 'bioenergy-kimlab.org';
+const isHere = (href: string) => (href === '/' ? here === '/' : here.startsWith(href));
+const name = title ? `${title} – Kim Group` : 'Kim Group – Computational Modeling of Renewable Energy';
+const preview = image && (await getImage({ src: image, width: 1200, format: 'jpg' }));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{name}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {isTestCopy && <meta name="robots" content="noindex" />}
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <meta property="og:title" content={title ?? 'Kim Group'} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site)} />
+    {preview && <meta property="og:image" content={new URL(preview.src, Astro.site)} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="page">
+      <header>
+        <ul class="profiles">
+          {profiles.map((p) => <li><a href={p.href}>{p.label}</a></li>)}
+        </ul>
+        <div class="bar">
+          <a class="logo" href="/"><Image src={logo} alt="Colorado State University, Kim Group home" width={200} densities={[1, 1.8]} loading="eager" /></a>
+          <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+          <nav id="menu" aria-label="Main">
+            <ul>
+              {menu.map((m) => (
+                <li>
+                  <a href={m.href} aria-current={here === m.href ? 'page' : isHere(m.href) ? 'true' : undefined}>{m.label}</a>
+                  {m.children && <ul>{m.children.map((c) => <li><a href={c.href} aria-current={here === c.href ? 'page' : undefined}>{c.label}</a></li>)}</ul>}
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+        <Image class="banner" src={banner} alt="Kim Group: Computational Modeling of Renewable Energy" widths={[600, 1000, 1500]} sizes="(max-width: 1310px) 100vw, 1310px" loading="eager" />
+      </header>
+      <main id="main"><slot /></main>
+      <footer>
+        <div class="footer-main">
+          <div class="footer-logos">
+            <Image src={logo} alt="Colorado State University" width={180} densities={[1, 2]} />
+            <Image src={labLogo} alt="Bioenergy lab" width={130} densities={[1, 2]} />
+          </div>
+          <nav aria-label="Footer"><ul>{menu.map((m) => <li><a href={m.href}>{m.label}</a></li>)}</ul></nav>
+          <address>
+            <strong>Kim Research Group</strong>
+            Department of Chemistry<br />Colorado State University<br />1301 Center Avenue<br />Ft. Collins, CO 80523-1872<br /><br />
+            Phone: 970.491.6381<br />Fax: 970.491.1801<br />Email: <a href="mailto:seonah.kim@colostate.edu">seonah.kim@colostate.edu</a>
+          </address>
+        </div>
+        <p class="copyright">© Copyright Kim Research Group.</p>
+      </footer>
+    </div>
+    <script>
+      const button = document.querySelector<HTMLButtonElement>('.menu-button')!;
+      document.documentElement.classList.add('js');
+      button.addEventListener('click', () => {
+        button.setAttribute('aria-expanded', String(button.getAttribute('aria-expanded') !== 'true'));
+      });
+    </script>
+  </body>
+</html>

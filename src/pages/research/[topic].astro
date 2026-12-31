@@ -1,0 +1,12 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { researchTopics } from '../../lib/data';
+
+export const getStaticPaths = async () => (await researchTopics()).map((t) => ({ params: { topic: t.id }, props: { t } }));
+const { t } = Astro.props;
+const { Content } = await render(t);
+---
+<Base title={t.data.title}>
+  <article class="text"><h1>{t.data.title}</h1><Content /></article>
+</Base>

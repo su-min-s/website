@@ -1,0 +1,8 @@
+---
+import { getEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Gallery from '../components/Gallery.astro';
+
+const page = (await getEntry('pages', 'gallery'))!;
+---
+<Base title="Gallery"><h1>Gallery</h1><Gallery folder="pages/images" photos={page.data.photos} title="Group retreat" /></Base>

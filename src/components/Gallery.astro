@@ -1,0 +1,19 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { picture } from '../lib/images';
+
+interface Props { folder: string; photos: string[]; title: string }
+const { folder, photos, title } = Astro.props;
+const items = await Promise.all(
+  photos.map(async (p) => ({ src: picture(folder, p), full: await getImage({ src: picture(folder, p), width: Math.min(1600, picture(folder, p).width) }) })),
+);
+---
+<ul class:list={['gallery', { few: items.length < 3 }]}>
+  {items.map((i, n) => (
+    <li>
+      <a href={i.full.src}>
+        <Image src={i.src} alt={`${title}, photo ${n + 1} of ${items.length}`} widths={[320, 640]} sizes="(max-width: 600px) 45vw, 320px" />
+      </a>
+    </li>
+  ))}
+</ul>

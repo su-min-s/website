@@ -1,0 +1,20 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { resources } from '../lib/data';
+import { marked } from '../lib/inline';
+import { picture } from '../lib/images';
+---
+<Base title="Resources">
+  <h1>Resources</h1>
+  {resources().map((r) => (
+    <section class="entry">
+      <Image src={picture('resource-images', r.image)} alt="" widths={[260, 520]} sizes="260px" />
+      <div>
+        <h2><a href={r.links[0].url}>{r.title}</a></h2>
+        <p set:html={marked(r.text)} />
+        <ul class="links">{r.links.map((l) => <li><a href={l.url}>{l.label}</a></li>)}</ul>
+      </div>
+    </section>
+  ))}
+</Base>

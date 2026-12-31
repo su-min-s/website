@@ -1,0 +1,76 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { papers, safe, slug } from '../lib/data';
+import { picture } from '../lib/images';
+
+const all = papers().map((p, n, list) => ({ ...p, number: list.length - n }));
+const years = [...new Set(all.map((p) => p.year))].sort((a, b) => b - a);
+const count = new Map<string, number>();
+for (const p of all) for (const t of p.tags ?? []) count.set(t, (count.get(t) ?? 0) + 1);
+const tags = [...count].sort(([a], [b]) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+const plain = (t: string) => t.replace(/<[^>]+>/g, '');
+---
+<Base title="Publications">
+  <h1>Publications</h1>
+  <div class="with-side">
+    <div>
+      <p class="filter-note" role="status" hidden></p>
+      {years.map((year) => (
+        <section class="year">
+          <h2 id={String(year)}>{year}</h2>
+          <ol>
+            {all.filter((p) => p.year === year).map((p) => (
+              <li value={p.number} data-tags={(p.tags ?? []).map(slug).join(' ')}>
+                <a class="title" href={p.link} set:html={safe(p.title)} />, <Fragment set:html={safe(p.authors)} />, <em>{p.journal}</em>{p.details && `, ${p.details}`} ({p.year}){p.note && ` (${p.note})`}
+                {p.figure && (
+                  <a class="figure" href={p.figure_link ?? p.link} tabindex="-1" aria-hidden="true">
+                    {/^https?:/.test(p.figure)
+                      ? <img src={p.figure} alt="" loading="lazy" width="350" />
+                      : <Image src={picture('publication-figures', p.figure)} alt={plain(p.title)} widths={[350, 700]} sizes="350px" />}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+      <p>† Denotes corresponding author.</p>
+    </div>
+    <aside aria-label="Tags in publications">
+      <details>
+        <summary><h2>Tags in Publications</h2></summary>
+        <ul class="tags">
+          {tags.map(([t, n]) => <li><a href={`#tag-${slug(t)}`} data-tag={slug(t)}>{t} <span>({n})</span></a></li>)}
+        </ul>
+      </details>
+    </aside>
+  </div>
+  <script>
+    // Open beside the list on wide screens, folded above it on phones.
+    document.querySelector('details')!.open = matchMedia('(min-width: 821px)').matches;
+    const note = document.querySelector<HTMLElement>('.filter-note')!;
+    const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-tag]')];
+    const papers = [...document.querySelectorAll<HTMLElement>('li[data-tags]')];
+
+    function show() {
+      const tag = location.hash.startsWith('#tag-') ? location.hash.slice(5) : '';
+      const link = links.find((l) => l.dataset.tag === tag);
+      for (const p of papers) p.hidden = !!link && !p.dataset.tags!.split(' ').includes(tag);
+      for (const y of document.querySelectorAll<HTMLElement>('.year')) y.hidden = !y.querySelector('li:not([hidden])');
+      for (const l of links) l === link ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current');
+      note.hidden = !link;
+      if (link) {
+        const shown = papers.filter((p) => !p.hidden).length;
+        note.textContent = `Showing ${shown} tagged “${link.firstChild!.textContent!.trim()}”. `;
+        const all = document.createElement('a');
+        all.href = '#main';
+        all.textContent = 'Show all publications';
+        note.append(all);
+        note.scrollIntoView({ block: 'center' });
+      }
+    }
+    addEventListener('hashchange', show);
+    show();
+  </script>
+</Base>

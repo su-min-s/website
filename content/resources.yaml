@@ -1,0 +1,40 @@
+# Tools and materials shown on the Resources page.
+
+- title: "Machine learning predictions of bond dissociation energies (BDEs)"
+  text: "This tool predicts BDEs for single, noncyclic bonds in neutral organic molecules containing C, H, O, and N atoms. Mean absolute errors are typically less than 1 kcal/mol for most compounds. To use, enter a SMILES string above (or use the drawing tool) and press submit. Reference DFT-calculated BDEs used as training can be displayed for any predicted bond using the neighbor’s link."
+  image: "alfabet.png"
+  links:
+    - label: "Link to Resource"
+      url: "https://huggingface.co/spaces/patonlab/alfabet_bde"
+
+- title: "Group-contribution predictions of Yield Sooting Index (YSI)"
+  text: "This tool predicts the Yield Sooting Index of a compound as a function of its carbon types. To use, enter a SMILES string above (or use the drawing tool) and press submit. Experimental measurements, when available, are also displayed."
+  image: "group-contribution-predictions-of-yield.png"
+  links:
+    - label: "Link to Resource"
+      url: "https://huggingface.co/spaces/BioE-KimLab/ysi_predictor"
+
+- title: "Cetane Number prediction (CNpred)"
+  text: "Cetane number (CN) quantifies the performance and efficiency of diesel fuels, and it is one of the criteria used to design biodiesel candidates. CNpred is the message-passing graph neural network model that predicts the CN of (bio)fuel candidates including hydrocarbons and oxygenates. Only a 2D structure or SMILES string of a molecule is needed to obtain the predicted CN of a given molecule. The code, model, and database used to develop the model are available via GitHub. The website for CN prediction is also available."
+  image: "cetane-number-prediction-cnpred.png"
+  links:
+    - label: "Link to Resource"
+      url: "https://cn.ml.nrel.gov/"
+    - label: "GitHub-pure compounds"
+      url: "https://github.com/BioE-KimLab/CNpred"
+    - label: "GitHub-mixtures"
+      url: "https://github.com/BioE-KimLab/CNpred-blends"
+
+- title: "Heat of Vaporization prediction (HoVpred)"
+  text: "The heat of vaporization (HoV) is one of the key fuel properties determining particulate matter emission and antiknock characteristics. HoVpred performs a graph attention network-based HoV prediction of fuel candidates at a given temperature by using only 2D structural information of a molecule. The code and model are available via GitHub."
+  image: "heat-of-vaporization-prediction-hovpred.png"
+  links:
+    - label: "Link to Resource"
+      url: "https://github.com/BioE-KimLab/HoVpred"
+
+- title: "2021 Summer Coding Camp"
+  text: "This GitHub repository contains the materials (Python codes, Jupyter notebooks, and slides) covered by the members of Kim Group and Paton Group in the 2021 Summer Coding Camp. It includes the topics from Python basics to cheminformatics and simple machine learning. The Coding Camp was planned and held to help computational chemistry researchers get the gist of various coding tasks that can potentially be performed in their future research."
+  image: "2021-summer-coding-camp.png"
+  links:
+    - label: "Link to Resource"
+      url: "https://github.com/BioE-KimLab/21SummerCodingCamp"

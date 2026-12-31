@@ -1,0 +1,26 @@
+---
+import { Image } from 'astro:assets';
+import { getEntry, render } from 'astro:content';
+import { marked } from '../../lib/inline';
+import Base from '../../layouts/Base.astro';
+import { researchTopics } from '../../lib/data';
+import { picture } from '../../lib/images';
+
+const { Content } = await render((await getEntry('pages', 'research'))!);
+const topics = await researchTopics();
+---
+<Base title="Research">
+  <h1>Research</h1>
+  <Content />
+  <Image class="overview" src={picture('research/images', 'overview.png')} alt="Diagram of the group's cycle: model, validate, predict, linking mechanism-driven discovery, material design and data-driven prediction" widths={[400, 800]} sizes="(max-width: 600px) 90vw, 600px" />
+  {topics.map((t) => (
+    <section class="entry">
+      <Image src={picture('research/images', t.data.image)} alt="" widths={[260, 520]} sizes="260px" />
+      <div>
+        <h2><a href={`/research/${t.id}/`}>{t.data.title}</a></h2>
+        <p set:html={marked(t.data.summary)} />
+        <p><a href={`/research/${t.id}/`}>Read more about {t.data.title}</a></p>
+      </div>
+    </section>
+  ))}
+</Base>

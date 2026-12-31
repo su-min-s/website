@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsItem from '../components/NewsItem.astro';
+import { newsPosts } from '../lib/data';
+
+const posts = await newsPosts();
+---
+<Base title="Lab News"><h1>Lab News</h1><ul class="news">{posts.map((post) => <NewsItem post={post} />)}</ul></Base>

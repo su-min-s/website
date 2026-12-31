@@ -1,0 +1,25 @@
+---
+title: "Theory Suite Retreat (Winter Park, CO) 4 – 6 November 2022"
+date: 2022-11-04
+cover: "2022-11-04-theory-suite-retreat-winter-park-co-4-6-5.jpg"
+photos:
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-1.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-2.png"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-3.png"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-4.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-5.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-6.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-7.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-8.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-9.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-10.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-11.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-12.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-13.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-14.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-15.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-16.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-17.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-18.jpg"
+  - "2022-11-04-theory-suite-retreat-winter-park-co-4-6-19.jpg"
+---
