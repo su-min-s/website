@@ -53,7 +53,7 @@ const plain = (t: string) => t.replace(/<[^>]+>/g, '');
     const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-tag]')];
     const papers = [...document.querySelectorAll<HTMLElement>('li[data-tags]')];
 
-    function show() {
+    function show(clicked = false) {
       const tag = location.hash.startsWith('#tag-') ? location.hash.slice(5) : '';
       const link = links.find((l) => l.dataset.tag === tag);
       for (const p of papers) p.hidden = !!link && !p.dataset.tags!.split(' ').includes(tag);
@@ -67,10 +67,11 @@ const plain = (t: string) => t.replace(/<[^>]+>/g, '');
         all.href = '#main';
         all.textContent = 'Show all publications';
         note.append(all);
-        note.scrollIntoView({ block: 'center' });
+        // On arrival the note is already near the top. After a click it may be far away.
+        if (clicked) note.scrollIntoView({ block: 'center' });
       }
     }
-    addEventListener('hashchange', show);
+    addEventListener('hashchange', () => show(true));
     show();
   </script>
 </Base>
